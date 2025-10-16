@@ -1,4 +1,4 @@
-const apiKey = "AIzaSyBUecNv6IWRRLfcwNb_9qEJFw65jZ8Kb2g";
+const apiKey = API_KEY;
 const useProxy = true;
 const proxy = "https://cors-anywhere.herokuapp.com";
 
